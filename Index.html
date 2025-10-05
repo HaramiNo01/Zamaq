@@ -1,0 +1,71 @@
+quiz_questions = [
+    {
+        "question": "1. What kind of company is Zama described as in their documentation?",
+        "options": [
+            "A. A blockchain payments company",
+            "B. An open source cryptography company",
+            "C. A cloud infrastructure provider",
+            "D. A data analytics startup"
+        ],
+        "correct_answer": "B. An open source cryptography company",
+        "website": "https://www.zama.ai",
+        "project": "zama"
+    },
+    {
+        "question": "2. What major technology area does Zama focus on?",
+        "options": [
+            "A. Virtual Reality",
+            "B. Machine Learning as a Service",
+            "C. Fully Homomorphic Encryption (FHE)",
+            "D. Edge Computing"
+        ],
+        "correct_answer": "C. Fully Homomorphic Encryption (FHE)",
+        "website": "https://www.zama.ai",
+        "project": "zama"
+    },
+    {
+        "question": "3. Which of the following is not listed as one of the libraries supported by Zama?",
+        "options": [
+            "A. TFHE‑rs",
+            "B. Concrete",
+            "C. Concrete ML",
+            "D. ZeroSSL"
+        ],
+        "correct_answer": "D. ZeroSSL",
+        "website": "https://www.zama.ai",
+        "project": "zama"
+    },
+    {
+        "question": "4. What does Zama offer for building confidential smart contracts and dApps?",
+        "options": [
+            "A. A low‑level virtual machine only",
+            "B. A suite of tools and libraries for confidential smart contracts",
+            "C. A centralized server for contract execution",
+            "D. Only frontend SDKs"
+        ],
+        "correct_answer": "B. A suite of tools and libraries for confidential smart contracts",
+        "website": "https://www.zama.ai",
+        "project": "zama"
+    },
+    {
+        "question": "5. Which of these is not listed under the “On this page” navigation or sections?",
+        "options": [
+            "A. Quick Start",
+            "B. FHE on Blockchain",
+            "C. Relayer SDK Guides",
+            "D. Tokenomics & Whitepaper"
+        ],
+        "correct_answer": "D. Tokenomics & Whitepaper",
+        "website": "https://www.zama.ai",
+        "project": "zama"
+    }
+]
+
+# Display the quiz
+for q in quiz_questions:
+    print(q["question"])
+    for opt in q["options"]:
+        print(f"   {opt}")
+    print(f"Correct answer: {q['correct_answer']}")
+    print(f"Website: {q['website']}")
+    print(f"Project: {q['project']}\n")
